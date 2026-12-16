@@ -1,0 +1,15 @@
+# Compiled output and build temp files
+out/
+sources.txt
+*.class
+
+# Local documentation PDFs
+*.pdf
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
